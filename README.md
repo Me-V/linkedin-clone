@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# LinkedIn Clone
 
-## Getting Started
+A full-stack LinkedIn clone built using **React**, **Next.js**, **TypeScript**, **MongoDB**, **Clerk**, and **Cloudinary**. This project replicates core LinkedIn features such as user authentication, profile management, post creation, image uploads, and a real-time feed — offering a professional networking experience.
 
-First, run the development server:
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend**: React, Next.js, TypeScript, Tailwind CSS
+- **Backend**: Next.js API Routes
+- **Database**: MongoDB with Mongoose
+- **Authentication**: Clerk
+- **Image Upload**: Cloudinary
+- **Deployment**: Vercel
+
+---
+
+## ✨ Features
+
+- 🔐 Secure user authentication with Clerk
+- 👤 Customizable user profiles with photo, bio, and job title
+- 📝 Create, edit, and delete posts
+- 🖼 Upload images to Cloudinary
+- 📰 Real-time post feed
+- 🔍 Optional: Search and follow users (if implemented)
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
 
 ```bash
+git clone https://github.com/Me-V/linkedin-clone.git
+cd linkedin-clone
+
+npm install
+# or
+yarn install
+
+# MongoDB
+MONGODB_URI=your_mongodb_uri
+
+# Clerk
+CLERK_PUBLISHABLE_KEY=your_clerk_publishable_key
+CLERK_SECRET_KEY=your_clerk_secret_key
+CLERK_FRONTEND_API=your_clerk_frontend_api
+CLERK_JWT_KEY=your_clerk_jwt_key
+
+# Cloudinary
+CLOUDINARY_CLOUD_NAME=your_cloud_name
+CLOUDINARY_API_KEY=your_api_key
+CLOUDINARY_API_SECRET=your_api_secret
+
 npm run dev
 # or
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+.
+├── app              # Next.js app directory
+├── components       # Reusable UI components
+├── lib              # Utility libraries (DB, Cloudinary, Clerk helpers)
+├── models           # MongoDB models using Mongoose
+├── public           # Static files
+├── styles           # Global styles (if used)
+├── types            # TypeScript types
+└── .env.local       # Environment variables (not committed)
